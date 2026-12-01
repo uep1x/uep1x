@@ -1,5 +1,4 @@
-```markdown
-<h1 align="center">Привет, я [ТВОЁ ИМЯ] 👋</h1>
+<h1 align="center"> I'm uep1x</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Начинающий+backend-разработчик;Пишу+на+FastAPI;Иногда+страдаю+фигнёй;Но+код+всё-таки+работает" alt="Анимированный текст" />
@@ -38,4 +37,3 @@
 <p align="center">
   <i>11:11</i>
 </p>
-```
