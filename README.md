@@ -22,7 +22,7 @@
 ## технологии и инструменты
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,postgres,sqlite,redis,sqlalchemy,docker,git,github,linux,nginx,vim&perline=9" alt="мои навыки" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,postgres,sqlite,redis,docker,git,github,linux,nginx,vim&perline=9" alt="мои навыки" />
 </p>
 
 > список включает технологии, с которыми я знакомлюсь или планирую разобраться. не все из них уже покорены.
